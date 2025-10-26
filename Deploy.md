@@ -10,10 +10,21 @@ sudo apt-get install nginx
 
 ## **2. Install Node.js via NVM**
 ```sh
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.3/install.sh | bash
-source ~/.bashrc
-nvm install 20.15.1
-nvm use 20.15.1
+# Download and install nvm:
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+
+# in lieu of restarting the shell
+\. "$HOME/.nvm/nvm.sh"
+
+# Download and install Node.js:
+nvm install 22
+
+# Verify the Node.js version:
+node -v # Should print "v22.21.0".
+
+# Verify npm version:
+npm -v # Should print "10.9.4".
+
 ```
 
 ## **3. Generate SSH Key**
